@@ -3,59 +3,46 @@
  * Licensed under MIT
 */
 
-.new-posts-container {
-  margin-left: 5%;
-  margin-right: 5%;
+.home-updates {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: var(--multipurpose-container-margin-bottom);
+  align-items: start;
 }
 
-.new-posts-container h1 {
+.home-updates > .multipurpose-container {
+  margin-bottom: 0;
+}
+
+.home-updates h2 {
   font-size: 2.2rem;
 }
 
-.new-posts {
-  display: block;
+.new-posts,
+.home-news {
   list-style: none;
-  position: relative;
-  width: auto;
-  padding-left: 5px;
-  margin-bottom: 0px;
-}
-
-.new-posts > li {
+  padding-left: 0;
+  margin-bottom: 0;
   font-size: 1.6rem;
   font-weight: 300;
 }
 
-.new-posts > li > a {
+.new-posts > li + li,
+.home-news > li + li {
+  margin-top: 1rem;
+}
+
+.home-updates time {
   display: block;
+  font-size: 1.4rem;
 }
 
-/* post date */
-.new-posts > li span {
-  position: absolute;
-  right: 0px;
+.home-news a {
+  display: inline-block;
 }
 
-/* add an ellipsis if post title is too long */
-.new-posts > li :not(span) {
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  overflow: hidden;
-  width: 65%;
-}
-/* space between links */
-.new-posts > li:not(li:last-child) {
-  margin-bottom: 5px;
-}
-
-/* remove last spacing */
-.new-posts > li:last-child {
-  margin-bottom: 0px;
-}
-
-@media screen and (max-width: 500px) {
-  .new-posts-container {
-    margin-left: unset;
-    margin-right: unset;
+@media screen and (max-width: 760px) {
+  .home-updates {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

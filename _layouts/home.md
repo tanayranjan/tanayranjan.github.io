@@ -39,18 +39,19 @@ layout: default
   </div>
 </div>
 
+{%- assign news_items = site.data.news | sort: 'date' | reverse -%}
+<div class="home-updates">
 {%- if lng_pages.size > 0 and site.data.conf.others.home.new_posts %}
-<div class="multipurpose-container new-posts-container">
-  <h1>{{ site.data.lang[lng].home.new_posts_title }}</h1>
+<section class="multipurpose-container" aria-labelledby="new-articles-heading">
+  <h2 id="new-articles-heading">{{ site.data.lang[lng].home.new_posts_title }}</h2>
   <ul class="new-posts">
   {%- for _post in lng_pages limit: site.data.conf.others.home.new_posts_count_limit -%}
     <li>
       {%- assign page_title = _post.title -%}
       {%- include util/auto-content-post-title-rename.liquid title = page_title -%}
       {%- include multi_lng/get-localized-long-date-format.liquid date = _post.date -%}
-      <a href="{{ site.baseurl }}{{ _post.url }}">{{ page_title }}
-        <span>{{ _post.date | date: out_date_format }}</span>
-      </a>
+      <a href="{{ site.baseurl }}{{ _post.url }}">{{ page_title }}</a>
+      <time datetime="{{ _post.date | date: '%Y-%m-%d' }}">{{ _post.date | date: out_date_format }}</time>
     </li>
   {% endfor -%}
     <li>
@@ -58,5 +59,23 @@ layout: default
       <a href="{{ site.baseurl }}{{ layout_page_obj.url }}">{{ site.data.lang[lng].home.new_posts_show_more_button }}</a>
     </li>
   </ul>
-</div>
+</section>
 {% endif -%}
+{%- if news_items.size > 0 %}
+<section class="multipurpose-container" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <ul class="home-news">
+  {%- for item in news_items %}
+    {%- include multi_lng/get-localized-long-date-format.liquid date = item.date -%}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: out_date_format }}</time>
+      {{ item.text | escape }}
+      {%- if item.url %}
+        <a href="{{ item.url | relative_url }}">Read the write-up</a>
+      {%- endif %}
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+{% endif -%}
+</div>
