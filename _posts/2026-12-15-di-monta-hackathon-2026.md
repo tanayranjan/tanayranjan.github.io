@@ -182,4 +182,6 @@ We did not finish the autonomous system we set out to build. The hackathon still
 
 ---
 
+Source code: [tomra-robotic-disassembly](https://github.com/tanayranjan/tomra-robotic-disassembly).
+
 Project evidence: [team presentation]({{ '/assets/files/posts/di-monta-hackathon-2026/team-blue-presentation.pptx' | relative_url }}), [training journal]({{ '/assets/files/posts/di-monta-hackathon-2026/latch-training-journal.md' | relative_url }}), [perception evaluation notes]({{ '/assets/files/posts/di-monta-hackathon-2026/latch-perception-evaluation.md' | relative_url }}), [saved evaluation report]({{ '/assets/files/posts/di-monta-hackathon-2026/latch-evaluation.json' | relative_url }}), and [video provenance]({{ '/assets/files/posts/di-monta-hackathon-2026/video-provenance.json' | relative_url }}).
