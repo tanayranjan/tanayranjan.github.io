@@ -2,6 +2,7 @@
 lng_pair: id_ctrl_hackathon_2026
 title: "From VR Teleoperation to Imitation Learning: CTRL Hackathon 2026"
 author: Tanay Ranjan
+img: ":ctrl-hackathon-2026/team-with-unitree-g1.jpg"
 category: Projects
 tags: [Robotics, Hackathon, Humanoids, Teleoperation, Imitation Learning, Manipulation]
 date: 2026-11-29 12:00:00 +0100
@@ -9,13 +10,18 @@ permalink: /posts/2026-11-29-ctrl-hackathon-2026
 meta_description: "Using VR teleoperation and imitation learning to seat wall insulation with a Unitree G1 at the CTRL Hackathon in Aachen."
 ---
 
-**27–29 November 2026 | Aachen, Germany**
+**27–29 November 2026 \| Aachen, Germany**
 
 Just a month after participating in the robo.innovate Hackathon in Munich, I reunited with my teammates from Kalman Krew for another robotics challenge. This time, however, we were moving from industrial robotic arms to humanoid robots, and from conventional manipulation pipelines to learning-based robotic manipulation.
 
 The Construction Robotics Hackathon 2026, organized by the Construction Technology and Robotics Laboratory (CTRL) in Aachen, brought together participants from robotics, computer science, engineering and construction to tackle real-world industrial challenges over 48 hours.
 
-Our team consisted of Varun Teja Kondra, Shiva Rudra Lolla, Ameed Nazhurudeen Sheikh Ali and myself.
+Our team consisted of [Varun Teja Kondra](https://www.linkedin.com/in/varun-teja-988359142/), [Shiva Rudra Lolla](https://lshivarudra.github.io/), [Ameed Nazhurudeen Sheikh Ali](https://www.linkedin.com/in/ameed-robotics/) and myself.
+
+<figure style="max-width: 480px; margin: 1.5em auto;">
+  <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/team-with-unitree-g1.jpg' | relative_url }}" alt="Our four team members posing with the Unitree G1 behind the timber frame filled with insulation." width="1067" height="1600" loading="eager" decoding="async" style="display: block; width: 100%; height: auto;">
+  <figcaption>Kalman Krew with the Unitree G1 and our timber-frame insulation setup at CTRL.</figcaption>
+</figure>
 
 ## The Challenge: Insulate the Wall
 
@@ -35,6 +41,11 @@ The complete task involved:
 Although this might initially appear to be a straightforward pick-and-place task, the deformable nature of the insulation makes it considerably more challenging.
 
 Unlike rigid objects, insulation can bend, compress and change shape during manipulation. Its edges can also get caught against the timber frame, requiring coordinated interaction between both arms to achieve proper placement.
+
+<figure style="max-width: 480px; margin: 1.5em auto;">
+  <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/unitree-g1-insulation-setup.jpg' | relative_url }}" alt="A teammate holding a controller beside the Unitree G1, with a large insulation batt in the foreground." width="1067" height="1600" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;">
+  <figcaption>The G1 beside the insulation material: a close look at the scale of the batt relative to the robot's arms and hands.</figcaption>
+</figure>
 
 ## Day 1: Deciding on Our Approach
 
@@ -62,6 +73,18 @@ Using the VR controllers, we could command the robot's arm movements and interac
 
 Seeing a humanoid robot respond to human movements through a VR interface was one of the most interesting moments of the hackathon for me.
 
+<figure style="margin: 1.5em 0;">
+  <div style="display: flex; flex-wrap: wrap; gap: 1em; justify-content: center;">
+    <div style="flex: 1 1 220px; max-width: 360px;">
+      <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/vr-teleoperation-setup.jpg' | relative_url }}" alt="Two teammates working with the Meta Quest headset, controllers and a laptop." width="1067" height="1600" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;">
+    </div>
+    <div style="flex: 1 1 220px; max-width: 360px;">
+      <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/unitree-g1-vr-control.jpg' | relative_url }}" alt="The Unitree G1 with both arms extended and a seated teammate wearing the VR headset behind it." width="1067" height="1600" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;">
+    </div>
+  </div>
+  <figcaption>Working on the VR interface together and teleoperating the G1's arms using the Meta Quest headset and controllers.</figcaption>
+</figure>
+
 However, controlling the robot's locomotion proved considerably more challenging. Although upper-body teleoperation was functional, we were unable to achieve sufficiently reliable forward, backward and lateral movement.
 
 Given the limited time available, we decided to narrow the scope of our project and focus on one of the most important stages of the original challenge: seating the insulation batt inside the timber-frame cavity.
@@ -71,6 +94,11 @@ Given the limited time available, we decided to narrow the scope of our project 
 Instead of attempting the complete autonomous pickup and transportation sequence, we manually positioned the insulation batt on or near the timber frame.
 
 We then used VR teleoperation to demonstrate how the robot could slide, align and press the material into the cavity using its palms.
+
+<figure style="max-width: 480px; margin: 1.5em auto;">
+  <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/assisted-insulation-handling.jpg' | relative_url }}" alt="The VR-operated G1 reaching towards an upright insulation batt while I hold it steady beside the timber frame." width="1067" height="1600" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;">
+  <figcaption>Exploring insulation handling under VR control, while I support the batt beside the timber frame.</figcaption>
+</figure>
 
 We recorded demonstrations for two scenarios:
 
@@ -147,6 +175,11 @@ It also highlighted several important challenges:
 
 This experience further sparked my curiosity about humanoid teleoperation, imitation learning and the integration of learning-based robot policies with traditional control methods.
 
+<figure style="margin: 1.5em 0;">
+  <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/team-discussion.jpg' | relative_url }}" alt="Our team presenting our work beside an upright timber-frame panel during the final presentation at CTRL." width="1600" height="1067" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;">
+  <figcaption>Presenting our work during the final presentation at the CTRL Hackathon.</figcaption>
+</figure>
+
 ## Future Directions
 
 Given more time and access to the robot, I would be interested in exploring:
@@ -163,6 +196,11 @@ Given more time and access to the robot, I would be interested in exploring:
 A big thank you to my teammates, Varun, Shiva and Ameed, for another memorable robotics hackathon together.
 
 I would also like to thank the Construction Technology and Robotics Laboratory (CTRL), Bien-Zenker, Hanse Haus and everyone involved in organizing and supporting the event for providing us with the opportunity to work on a real-world construction robotics problem using a humanoid robot.
+
+<figure style="margin: 1.5em 0;">
+  <img src="{{ '/assets/img/posts/ctrl-hackathon-2026/hackathon-group.jpg' | relative_url }}" alt="A large group gathered for a cheerful photo beneath the CTRL sign in the lab." width="1600" height="1067" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;">
+  <figcaption>A group photo with the CTRL Hackathon community in Aachen.</figcaption>
+</figure>
 
 I look forward to further exploring this direction in robotics!
 

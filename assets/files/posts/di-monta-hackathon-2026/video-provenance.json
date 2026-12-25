@@ -1,0 +1,488 @@
+{
+  "description": "Original Team Blue replay and hardware demonstration provenance. Historical source paths identify the original experiment workspace; its bulk data is not hosted with this post.",
+  "latch_replay": {
+    "video": "team-blue/output/presentation/latch_simulation/latch_opening_mujoco_isaac.mp4",
+    "duration_s": 36.0,
+    "output_fps": 24,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "audio": "Silent",
+    "chapters": [
+      {
+        "video_start": 0,
+        "video_end": 4,
+        "label": "Saved Isaac machine alignment"
+      },
+      {
+        "video_start": 4,
+        "video_end": 8,
+        "label": "Saved Isaac latch detection"
+      },
+      {
+        "name": "APPROACH",
+        "start_sim_s": 0.0,
+        "end_sim_s": 33.37999999999483,
+        "video_start": 8.0,
+        "video_end": 14.0,
+        "label": "03  /  Approach with vertical fingers"
+      },
+      {
+        "name": "CONTACT",
+        "start_sim_s": 33.37999999999483,
+        "end_sim_s": 46.20800000001051,
+        "video_start": 14.0,
+        "video_end": 18.0,
+        "label": "04  /  Establish gentle contact"
+      },
+      {
+        "name": "PUSH",
+        "start_sim_s": 46.20800000001051,
+        "end_sim_s": 110.90799999992292,
+        "video_start": 18.0,
+        "video_end": 30.0,
+        "label": "05  /  Follow the bounded latch arc"
+      },
+      {
+        "name": "WITHDRAW",
+        "start_sim_s": 110.90799999992292,
+        "end_sim_s": 124.62799999989095,
+        "video_start": 30.0,
+        "video_end": 36.0,
+        "label": "06  /  Withdraw and let the door spring open"
+      }
+    ],
+    "scope": "Fresh MuJoCo dynamics replay of saved Isaac-guided targets; no new live perception or RTX rendering",
+    "diagnostics": {
+      "latch_angle_deg": 32.35803377625307,
+      "max_latch_angle_deg": 32.35803377625307,
+      "door_angle_deg": 10.600600755218053,
+      "door_unlocked": true,
+      "max_latch_force_n": 9.339194854204528,
+      "unplanned_contact": null,
+      "simulated_seconds": 124.62799999989095,
+      "release_threshold_deg": 25.0
+    },
+    "note": "Isaac observations shown during motion are frozen precontact captures, explicitly labelled. No new RTX run or new post-push visual verification.",
+    "source_sha256": {
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-002/observation.npz": "b2fc4b2982893d21a5753f90dd5539474fe57cd5a887ca8ef7372b63226f9672",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-005/observation.npz": "7602557fb851231006bdcab0086f4ca6e36f00aed28ce1795917e890fd921d47",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-002/stage.json": "6ae49b1db723f2d1124afbc65ab35970e07bf9d753ff6d11673371c76db066d3",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-005/stage.json": "41e264fdd877bac3cb2f5b4821cb9ea0181b62c2bb4205a73fc54cce033b57f7",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-006/stage.json": "f607ddf0825d805f668c3e7b167ea013ee8b7f53a875c377c41a2f348c7a6e4b",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-007/stage.json": "869019ceeebb9e27887e327b98d5b4fb8c64b441490e00ed8ecd03aecccdfa05",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-008/stage.json": "f40132403a53d0554637131d44901ddc838417945efe83dedad9c313d91e0a30",
+      "door-opening-backup/output/latch-realshape/latch-stages-20261214T101133_636179Z/stage-009/stage.json": "7fab8e4709f44228f2e12402620d8b0dcbcc81481b049f83281ac1c03da4e9cd",
+      "door-opening-backup/output/latch-realshape/motion.json": "57458c44c025ab1b0f66f6e1f7b5c3d110e117d229c8a33dbb519f69efba264b",
+      "door-opening-backup/output/latch-realshape/calibration.json": "bdfe537c51186752d5019052e8f102b3f4302a67f724f63750605d624a521f31",
+      "door-opening-backup/output/latch-realshape/machine_alignment.json": "b02656edb0a43b521788e1c784b07cb2e9fdff0c0a8319f5d90469de7c1df264"
+    }
+  },
+  "door_replay": {
+    "source_deck": "https://docs.google.com/presentation/d/1Jg1iVzG2yUeHq1vHPqY_O8Bpb9tSJt2UbTd9SO37cLI/edit",
+    "source_deck_modified": true,
+    "video_type": "Fresh MuJoCo dynamics replay, explanatory cards and saved Isaac/real-image detector evidence",
+    "audio": "None; speaker notes supplied",
+    "replay_scope": "Post-latch fixture to 70-degree planned door opening; no full perception-to-door rerun",
+    "guard_result": "No unplanned contact in delivered bounded replay. Earlier 90-degree attempt hit a forearm/wrist self-collision guard.",
+    "sources": [
+      {
+        "path": "door-opening-backup/tests/fixtures/door-push-start.json",
+        "sha256": "5dd90b12e68f7cdffc7a490a27a8a3c0d93c844fb84e83f73df0a46c94492f17"
+      },
+      {
+        "path": "door-opening-backup/output/leg-alignment-check/legs-noisy-True.png",
+        "sha256": "efa9cfa2bda363432917d0742609445c4934e6b4ffa62cfd96d31f24def1a1d7"
+      },
+      {
+        "path": "door-opening-backup/output/latch-perception-update-v2/sim-stage-007-updated.png",
+        "sha256": "e3d52c765c6daf2ca4ff80b7ffe3d7812a40b78dc7ab4969f1bdbf6574b7197a"
+      },
+      {
+        "path": "door-opening-backup/output/latch-perception-update-v2/heldout-accepted-audit.png",
+        "sha256": "cb641a43069916fd52a23a706cb3fa233787f06f8a9d5a06f06247d0c73c6c11"
+      },
+      {
+        "path": "door-opening-backup/output/latch-perception-update-v2/evaluation.json",
+        "sha256": "1d1e33dbf6486dcdd11553b44d02d76ac326315e6f4666b31bc167837677f8d2"
+      }
+    ],
+    "added_slides": {
+      "8": "MuJoCo + Isaac: Simulation Setup",
+      "9": "Door Opening in Simulation",
+      "10": "Machine Alignment & Latch Detection",
+      "11": "Testing the Latch Detector on Real Data",
+      "12": "Hardware: What Blocked Completion"
+    },
+    "embedded_video_drive_id": "1J8l5hSti6lTdCOHpNXmE_6vszh2S9AHZ",
+    "backup_video_drive_id": "1qkJECB3QfVvF9tBqc_Ch6lSST2B3WTGM",
+    "removed_slide": "Former slide 5: Built for Reliability & Flexibility",
+    "slide_count": 12
+  },
+  "hardware_demonstrations": {
+    "video": "recorded_hardware_task_collage.mp4",
+    "duration_s": 48.0,
+    "output_fps": 24,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "audio": "silent",
+    "chapters": [
+      {
+        "start": 0.0,
+        "duration": 4.0,
+        "title": "Separate recorded tasks"
+      },
+      {
+        "start": 4.0,
+        "duration": 9.0,
+        "title": "Latch pushing"
+      },
+      {
+        "start": 13.0,
+        "duration": 12.0,
+        "title": "Door opening"
+      },
+      {
+        "start": 25.0,
+        "duration": 15.0,
+        "title": "Nut unscrewing"
+      },
+      {
+        "start": 40.0,
+        "duration": 8.0,
+        "title": "Three-task collage"
+      }
+    ],
+    "presentation_scope": "Separate recorded task demonstrations; not an autonomous end-to-end execution",
+    "source_capture": "Approximately 1 Hz RGB; held source frames, time-compressed with timestamp-based sampling",
+    "display_rotation_deg": 180,
+    "cropping": "None; complete source image fitted at original aspect ratio",
+    "nut_scope": "Annotated engaged CCW turns; not independently verified complete nut removal",
+    "sources": [
+      {
+        "key": "latch",
+        "dataset": "dec9/latch_door_opening_1796819615843304360",
+        "episode": 0,
+        "annotation": "Pre_Processed_Data/latch-review/annotations.json",
+        "metadata_sha256": "14a351b3c952dac573da74af9a2ebaf79d24f78a9c8c873dc33619679b20a09a",
+        "annotation_sha256": "738a997c6881d982fd488f3f105288e28591bcdd91258dba9d011ba3ef781b7c",
+        "source_fps": 1,
+        "sections": [
+          [
+            119,
+            136,
+            9.0
+          ]
+        ],
+        "images_sha256": {
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000119.png": "2dd0f5f3dbbad05f8fc8a0197c5ca49f5856702fea53afe7cc6e99b6add8c4d2",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000120.png": "6fcede0f36dbd54f8f0618b0745a540dc1a46386768fd40e6884bae397f785f5",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000121.png": "d6d4b53f39c13532b9fd92ab0a93ed66b123e2de9b343f385b82e66d033d8b30",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000122.png": "e1c445ae3a903ebdce94d392aa060dbdf8058a5c287ca83decdf46605ea17408",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000123.png": "28caaac1c7d2f6092aa2f0540ce117641d079a987fcb79afdc12183759847da3",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000124.png": "bfcc464666bb0ae0597651e2a63ba62f00cacde4b5a5985a4ef7e2ce0be02d3b",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000125.png": "541d5a34017bbd667aacc4a1da5a3826fb2f3f0101e0c97aac89b208d036bfeb",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000126.png": "fd8d6ff6ad74bc4a2489ae22912cbe05da4868068a82bc8cadfd5e48d14eee13",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000127.png": "e285a9c96390a05df5b1fa8eb660b13e2cdf976c4cf2b1e87cc297b6975a7668",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000128.png": "ec84dcfa9b98b3533d38173157f23049c90e9d6c9e65aa145b5fce018b423f8d",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000129.png": "562c69c9c8496b546abd5d9177d5c963b8bff5b25c19b04ac30a9559aec64fdb",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000130.png": "53edd5b3849ccd4b2512c2d103cd76b92804e177e531c4ccb9a23fc351afb881",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000131.png": "ebeef29ff9e9fe1f285156531b0c521f65ab187a941c0f2436ba8ce146777b40",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000132.png": "ed6f02a2ef11d67e662d8b7a77aaef624b77fc7e208f2bb74d62b48a9d6f9141",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000133.png": "774ba15cfcb3cf6da2589afb851c866d11b887b22711b24136b882666ca452b0",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000134.png": "2ce99ffff0273231549d311a396d8fb11018443cb21ed194a722734283b89c64",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000135.png": "8c9bd08b634e1858f7c33f148d055cd264bc4c9337284536aba54234defa4bc6",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000136.png": "ecae2103fd1581c6767076335136787c73ee6bf09c665187541d8e6c82a73dba"
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 9.0,
+            "a": 119,
+            "b": 136,
+            "source_start": 1796819741.658257,
+            "source_end": 1796819758.6800308,
+            "speed": 1.8913082016838922
+          }
+        ]
+      },
+      {
+        "key": "door",
+        "dataset": "dec9/latch_door_opening_1796819615843304360",
+        "episode": 0,
+        "annotation": "Pre_Processed_Data/latch-review/annotations.json",
+        "metadata_sha256": "14a351b3c952dac573da74af9a2ebaf79d24f78a9c8c873dc33619679b20a09a",
+        "annotation_sha256": "738a997c6881d982fd488f3f105288e28591bcdd91258dba9d011ba3ef781b7c",
+        "source_fps": 1,
+        "sections": [
+          [
+            134,
+            196,
+            12.0
+          ]
+        ],
+        "images_sha256": {
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000134.png": "2ce99ffff0273231549d311a396d8fb11018443cb21ed194a722734283b89c64",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000135.png": "8c9bd08b634e1858f7c33f148d055cd264bc4c9337284536aba54234defa4bc6",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000136.png": "ecae2103fd1581c6767076335136787c73ee6bf09c665187541d8e6c82a73dba",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000137.png": "b06db7d5a1cb962966be11f0543a05f97a632fec0b536067baca995d33b42ec7",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000138.png": "b09db06d79216409f85d7a9289ed88816facdc7afb6864447e05aa95b797131a",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000139.png": "5a072b1d8eaf89c759c95a76f013320a39ccb0c5b96a143dc1ec661b540947f2",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000140.png": "67d696239b1ae3b10ed2ca22929de965912e35c821a93152bc2c39a6a63981e2",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000141.png": "03870444a661f79a1a84e7fbed4ec1556d3cb5e6935a9e876ac6d828fe1d0eef",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000142.png": "d61a92ee8ec8199a796af6f42d1e7c748fcbfb227ce57b0111c5a4b79a864f52",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000143.png": "4a94894601b00dbab29c206b0b1f65f02680ed0b26bc2900bd9216f90b854f79",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000144.png": "7c2340b5e68552046a8e64112d6a21196bdf627eaa97a35e18aadcaf16a67baf",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000145.png": "1c57dbad1d1694b15807922ca27de0fc0d6ded41bbb6781015f8340867af26be",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000146.png": "0bca1b2d27978d57ed944f13e8029156aeb39f0539a9b61ca9a7e00dcfe473b8",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000147.png": "7413412b68e837282a1f341849ef97d05b69c6668afffa594ec1cc641dccdd50",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000148.png": "60fa026fa38085ee8937138fb79a7cc18d427693e044a149caf6758030456ff6",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000149.png": "89c0374e1b3ec8c659e48e9c310c499d8918e445f2891435b733863ff07ee88c",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000150.png": "97f1773f7cc9a345b7e72521db3fe202c6ab623ad01a07201005599c08ae4362",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000151.png": "a372987dfdd9c4d5a68729492c1316399aa7cff056b2c73b0c477a87a30a65b9",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000152.png": "884439a1844bf3d3df473f1b82a599e4727b6b777ba4f6cf38c29536e981796e",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000153.png": "c09e08be625437a8303db65fbbf80105d842d48643f153c2e68d277cba341e48",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000154.png": "cc41d72ea8b9a6cc2edc7b6ebc92544af2c2300fec657ec1215fa9e9aeac2fec",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000155.png": "305078837fe289ff3f48826cb0d2cf59bc9d17c02da5d3caeb1cd183cc1d1189",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000156.png": "65af5e9207147e8bf34cc635d9061e36c1dbd64f1cafcad19aefdd11240d51c3",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000157.png": "7ce63f7a1f12a62bf4e18d916f9c266f8ddf990267c8868827c30b13a8b6a891",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000158.png": "d55974fcd5f7f5d528920255f25508ce7b639c4f4059265586d63a2bd770deda",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000159.png": "54800df91faa61d43ce92813f004fab01bad899e79e7e3b38439788920c3d1db",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000160.png": "3de825d7ee1f70d3f0f8f83288f2e81aa41aa1110377929a3607706850d32ee2",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000161.png": "cd49dd31e356d341f8f69d047fc0ea703d8cd274080b45e0b10a3fdd34ebaf61",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000162.png": "c0a2d7f1694f2e47b0c29f5d16ceaac18289a2a2947e6fc2d68525edbeb5bc71",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000163.png": "1ed969f1aab62d4e8f1cf238bf60c28ad0b5c63a538c0bfea931c01cf3ff9971",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000164.png": "af6835111deea05a20eb74db3063b5de62914d4b1c24b7163583462a65b42887",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000165.png": "37b54dec0977f73363fea065bfea945724cb0a216dcf0c18de640c38e6c40016",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000166.png": "93085ad5df3c66076844b74347f99e97aea7f8ecb241e11e4aff7e3b7bff662c",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000167.png": "153598d13414123817cbd4bb28c6dc78445d923a03a8c7f4ebb9fd451b55ff4c",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000168.png": "586e179da1ef654ce4035351e27c2fe62eedf9b1238e1495cff6d271787e3f14",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000169.png": "b39d8543f78c6bf192436e27330a30de77d9dcf878097ddae2a92fa6d850ccfe",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000170.png": "9bd6030c633f341165fbbdaba71d281dfac186b1b6b0e33c4060641c13e1d2dd",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000171.png": "98054978584c01082bed12d02c975e209685e69c120d5708f46c667711489523",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000172.png": "b5cd19d29cec419db21dd53abfa6fc9f4fd41b62c8c6e2d691c0d75613c9eefa",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000173.png": "11871887a25bb1241ddc95df6fbb3515e8ba6f3d33612b19933fdc5a8eac7526",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000174.png": "2a16bc4468e3682bdffc512b007f546edbac5c0a430a0312bedfe0143ba8d39d",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000175.png": "28cd686ddb71cb0df73b3ecccd48726f39f6d04dd4826ea0e32611ec4978f31e",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000176.png": "40a264418035f5679159930b5e6f08de193c0ed2208273beefee1c6c05d8ee46",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000177.png": "d8d58a94d68aaaefa32fb998746f468be7cad1af48831389a8f9f0bf70df2329",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000178.png": "4e9eea799a744f5cbd85ad251a3d813c26b770885ae5a8fc2959d62fbe5e1d77",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000179.png": "246da47c6351c05aab9d4ca2368ebe72a508ad1de4d3d753bda9454d4a10adef",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000180.png": "e3762ffec17564cb94e0b346009b7478566e811c29d521d7487cd11996b70953",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000181.png": "6e179d350230d391a1b323a33aaa6217dc572ddf22153928a09e9ba8e41bdc95",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000182.png": "d3a97664c05dd4c8dc2b624f67c647580302d4392c7806f3e719d7f0621b00d2",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000183.png": "1e97f92cb17e1ad0596d35f40b7380ed0d80747d847037fed83125e5d235fce7",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000184.png": "52f60d2edd78f0238ff7b154ffd774ac752de08a37a47d391d5f707ea3105437",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000185.png": "89a4aca2ca8ce0bc47cb8d322b5794c89606b2ade8f2eb6977dd24218d3f6c76",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000186.png": "b7716200178080020d13e0b982b50d1d1917826cb75151b1d62cdb46515bd5ce",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000187.png": "872b60799a0ae187051f6429cf65c1a18c7eabfc27fc409c6a7ef257e4bca2c3",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000188.png": "d8e736c94d24e280b279debea6222f59ca3b7ca149701563478411618ee5b674",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000189.png": "c37bbbc9839284d2f498101296eff5f43d7f808305dda6a7bb4c1486c456ecb7",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000190.png": "d8048b52530fa0936157cb0d73aa6ae38053efc45cac6f19556f18ca39d250de",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000191.png": "226418fb0e488fc98d2aeff13a23ffbc271601d1e32472522e8c8a6c73dc8111",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000192.png": "22921922457578839b354459b88f185747b34d0cbb8a8d3d5d005f7686fa5304",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000193.png": "d01b542434fa55fc3f68e43bbf20a0395c789b3b966b542e2c3d99746a3fa4b3",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000194.png": "2c8e38477709a606b47ad13ed6b4eecd56c56990b9c9d42951d319dfd6a8c033",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000195.png": "04062745422e8c315dc5eb02c2a77eab9ee7693b46eb0d8fbe1df6af02f0ccbc",
+          "dec9/latch_door_opening_1796819615843304360/images/observation.images.rgb/episode-000000/frame-000196.png": "db8f7f2f8cee7355d1f501e4fd7433d5685f1d2632c0218b3edd40d8809d651e"
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 12.0,
+            "a": 134,
+            "b": 196,
+            "source_start": 1796819756.6773372,
+            "source_end": 1796819818.7176175,
+            "speed": 5.170023361841838
+          }
+        ]
+      },
+      {
+        "key": "nut",
+        "dataset": "11Dec/screw_opening_1797003257572153249",
+        "episode": 1,
+        "annotation": "Pre_Processed_Data/unscrewing-249-v2/annotations.json",
+        "metadata_sha256": "8b14826fd87e1d71aa031b80ca5fee76262e91cbe9b23e51d7aa522d6d04113f",
+        "annotation_sha256": "9557a23df973c7ab18fcee680a2525a113e6a5c2c5bfdc26d5c7dbc335cc7b6b",
+        "source_fps": 1,
+        "sections": [
+          [
+            89,
+            114,
+            4.0
+          ],
+          [
+            239,
+            286,
+            5.5
+          ],
+          [
+            476,
+            526,
+            5.5
+          ]
+        ],
+        "images_sha256": {
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000089.png": "b0dc19079e40d00d127a9000442d6deb6242ebc69d60ef62048c4261aa2465e1",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000090.png": "a9fba7a0897991929b1de80b45b6caa514417ca93cb37d1ae9b0d5cb5f311649",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000091.png": "39521934223c67d5f9bed3d63e0b0baec8441dd695fb3c739de51c71fe1c854e",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000092.png": "418fac749641b3d9b1bfb50ae190b288bbd6c2531ce70cf35f40cd69c0a7e540",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000093.png": "c3360a264d8d78bdb70865c30393cee41a01c759c6cf476602c86c0fb113daac",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000094.png": "0367a38563f411fff1b4739d82cfe505277a68c1b1004aed663f14675a12eff1",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000095.png": "37416baee3446f43bfa4a48ef628903462f5e9d446a623a929722a53adcd5b27",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000096.png": "7c26df13dd5b1c0d04fdf5f89cebd1cc9e299b8bdb47276d983fc98213ed3d3a",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000097.png": "c58c489e0094f5061adb9a350a308b663856fdc01ac16cc183599cd78f390b43",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000098.png": "ee4aeaf83cd03e1e02a859598964816dba660892e487cf5e436083e1806055cb",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000099.png": "5c6367e4019542da47c9b4dba9caa74724248242cec11980dfcd62bc134bfa2f",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000100.png": "724c5399fb96b09efe7a6087b085e61777c5de82e9637e6bb28b19a2adae38a0",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000101.png": "18484a3e56fa98dcd97f2384dad84890fda5fc657a702a5da13dc3f022367b53",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000102.png": "be8b132de591713d2f02034007928ac63adf169aeb4b08fb5a5813cbb1291e90",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000103.png": "34cd3db43dea6e50e9b16b0b29efd4f025bd16c468fa04b868e4e36da62fba4d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000104.png": "3f795dab9fb3c243bbcf1633515ea3dc12d378452952fab2013a7aaf3f0e00fa",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000105.png": "253adb0974bea615d9f91e9b876ba1133638219746edda6396a90f1dbe612f64",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000106.png": "5208d953c200473ce8f637892ebcfe472504ea9887ea5c7a5ff9d82d02ff837f",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000107.png": "1a0ecfd1566faffcbefa9be051eec9937e6729d707057142639e04e0c57148ac",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000108.png": "220e9cbb76af632724bbed3f2714594cecd962aaec883f7343df921e2e8c6e0d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000109.png": "dbdc6f3bc33db7805395409f60b6a49bfffbd7f0011223b75450b92af4acdd79",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000110.png": "b8dfa9afb05227888338a9c4864356a10e59fe71cd5e1845e2db07498215937a",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000111.png": "db4cb1820957834fa4143f4452947ede7b7a49e96263686df06ba66ac1c61ec6",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000112.png": "6bd1d132d8f34b73d3412d00f5a6cddabba18ee56380b19fcc56c7b513697704",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000113.png": "c0592a8df934970eb3b876c9863e08546fcc54c9f1bd434041a0e41aff072bfd",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000114.png": "4d0c94543b5ad771d023b268ffb7860af8b7b0eec46158f617d9dc73551a5bd2",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000239.png": "8b9e4dd0e7f2d4cb37f90e64f54d9ea583609a2487680b8530d83f7ea90b4949",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000240.png": "851961bc5a99ecad8789e67a6cda43be2d6ed83d91744dbb9ef18a08b590a3c5",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000241.png": "1245da85c6a2505845473ab4ce3e5e8425e49d9c5217e080b7290d8068c6aa2d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000242.png": "0ef8b618d6b33ac3fac41c97e8fa2e74220cd3ea7e23e97da04c4fcec85b8aca",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000243.png": "9daea4d613776b531e7cddb5d1a8a2b482d680a6d754afa5d69827985eb47697",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000244.png": "4e06585502fd56cabe1ac70b7ec42680f558f8fe000d9988b87526a534bc4a7c",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000245.png": "7cc92ff88d71f022cc2f67a54cf7f6ab89ea98e2d4923e2447a8b438bc441e93",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000246.png": "73f221f8c0f23e855e6c9053188ecab8bc6deb4d27514ac2730719f0a3559b37",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000247.png": "12da73a3d70a4817af5e938f7903d15857ebc60c9ff4669a70fe37609922ee61",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000248.png": "e4e9d76642490d575fb6a5e94a3413186082669d37fd44120c0c672604bdf792",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000249.png": "9bf986e95059ec0e53d0d6a3f7d32826a94a2f006b31b5c7cd3d2eb34e609597",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000250.png": "7ca16d244f9db0223b5deace4ae37f40d2ff02ea731eca4cf274559fae112d9c",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000251.png": "24e15b0881c95b7bb76af4350d438b2dee1f740d55354d466996611e5c5d4fb6",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000252.png": "742ff60cddeded1265feea387bfcc64d1626b48ed0a59f6f15e970937332243f",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000253.png": "1439d55a0b0b88bd3c37f94476ea996d81115453eaad7a0161402129109c6f9c",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000254.png": "46ec0ae375e9cd66d21fb76179c1d4a28d3ccb45105c1e33687ef3c0f94b67c2",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000255.png": "cfff8b1e7f77f28b2af05e271f6c17b05a70d2eda2e69b40127437dc8e37ff45",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000256.png": "41314c741b05919c6f2a65052f03115b1f217716776fd1936c1f499e0a7bfdb4",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000257.png": "36caa210f3ab2e7c2a44f01954521421b550d6b0755799b0b6459a8d9f4388ad",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000258.png": "784c76a9c85d7db1cfa580f22d468ac4d55e9788b9ae4e12352b27f3389dc190",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000259.png": "18cb97056fca3111a5dbadf31a69c3d7e579f3b8b40898b43a76d71bc8360848",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000260.png": "580b11d945b165ae1ae22bb8d9a648bf2948aa6ca70d5e5c94127d7d66ea976f",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000261.png": "09c79959e10ba314593799a90dab11aaca4514174e5a078a2d1fcfdff45c2006",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000262.png": "0b8c279f2bdd589fb2045d64f3cab40300f0d395df41bc33e7dad27b347a0f99",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000263.png": "ebf17d5e07f0b5e9438155cb8c204aec69f6cda26681b085aded1b6e744a308c",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000264.png": "1e958b3a4742b35ce06c8c2596121186726457d9eeb3524b50c43f1504475679",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000265.png": "3bcde5896276138dd9a49da9e02ce17ff6df78885e3b563dfdfc169d0758ff4a",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000266.png": "985c7612122209c95b096326fafdd205cd528ca231d0459909d976c0b4ab6fcb",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000267.png": "ea78a32bfec8653379f709293827484d92c8697e0c150415ccb1bc6279a35aab",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000268.png": "c80c473275a0bf533b0c3db4b946aea8cae1e9b2a2594dba08506a4182fdcf40",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000269.png": "0bd2f74c00c19da0c9d91efc8222c572f8981bc01e672270b75bc22afc9a3dca",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000270.png": "207f202b535652ab3272250c2df3399a548401382758f7832213d71d52638813",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000271.png": "14c16e5b8161e2eb909dca9dd121376215daab6d1b9d2df38fbab89cbe6cf5eb",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000272.png": "53e0386ae05387628cbb9c1c9ce461c56d4eddc5ebec6a0732d29ea4071ed989",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000273.png": "5178a3708d1e7d206b906507794271c79a4ba5e913d2e5e4ca78f07bc617fd4e",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000274.png": "04ab629561caf13eaafcfdf16236af902ef55d90985f24bd4392c6c8a31198cb",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000275.png": "2508361abb02a08de0229c5dffeccbcbf7e83ad4fd0389fbc335b95393056828",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000276.png": "a522e323e6f593492b62873abe7180c7e928d25893733179d41029191fbbabad",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000277.png": "4ee659a1553713c33bf770241f718e815ed1df1f074b59ec3ef797d0fe4c78a5",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000278.png": "1bf6078d87956624376f912175f126488a77a3a5a5254a3cf6cb79ebdff2361d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000279.png": "e38275c22ee7e4250f53f1738b6ab034a71a2ee05f7e937b1b210d3cb7ee4a5d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000280.png": "4b3970c294437d642525d4fe1fc966319ad90bbf0f626e85453dccb4c97c3164",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000281.png": "921a1e99a4afe8f9780a66868c2ac66ff6ad73814298eca77fb1b2079ded68aa",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000282.png": "cc608a7a5b1c1a6934dc7c148727aa4768b4fbf8a5ea60839e6be5c2416c42b6",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000283.png": "7fdcfcad3851dc15a741bdd42ff209c7dfe2929b9feca129433c3716e13aa036",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000284.png": "1f22ac6dae38963f06f82f82b45bf3af2f3e6c4168c394aa4de5ae7db4d54cf3",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000285.png": "fccd7934349ffb812377693ca3482223dab2fbae962439494da46a92b8b1a310",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000286.png": "88a28461c75209cdce091982cb2df3c5014e2b62e313d1aba710b2bdf678c648",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000476.png": "2d7d39381877748d1ba9093df07b69f351254578d3e073a7b0f3454690cc15a5",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000477.png": "b5b5e2e695f0f9cb266ca775cab249a8910bb0d7d525badb0bca7282a291ea23",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000478.png": "a4414258d7b26a0e34dd8553cd206b4ac711667da38a3d8274f51fb52e45dd25",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000479.png": "57f983870bac1d350746051b5ba93faa037603f2d0484f0e3bacfee1ede7ab57",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000480.png": "ca90b00d79832be25866899bd8f6550bd5b3522e37079a015d8f1b3ee2e887b4",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000481.png": "1f44ac32785a404bc6a1754237011dda29fc9de378fdd362e2f879dae74d6c6f",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000482.png": "68ccbe034c0b4b5746b44e391186694bc48e48df9b784b5e1e4a67e54bbebd22",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000483.png": "7c10325c437b87cbadbdfde8735ea8eb4ac1f95a0173a650925c82e32f8fd6d2",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000484.png": "9fef1b121f02f47ec53f12093d8c1a74cc660d53d44c56c7cc1956d6a22ed2a3",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000485.png": "4b25801ac5e0443a7cbe0f16584f2df9e4c0cb9d41a2137adfa5ce42b7e5a210",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000486.png": "4d1ac059bc2d47c7268645e9fb136d31e22fd069eabbd972f21aaa9062c70c91",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000487.png": "9e086288130158905b0838e61722d6c1720cf0ca3ba02197ce406afb2e40b090",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000488.png": "b26184cf9d11a11a30c9ebe62dcc02e8d08bd16a6d89150910c9fbabb51c39a4",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000489.png": "47f2b5c810c114501364d484a268fbf2881fcc910acf560f8d787801d5b7b8f1",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000490.png": "5314da98783d5fac65d207cba402f90e7995f06ed65f82b3537f1d4aa8b3df03",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000491.png": "bfd4fc0fb887e7e9b8d37ed130c0475b12118622be83952aa954dbe1a136d3dc",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000492.png": "63fc548731ec942685e20c2659828e06ee5f8b6c0884df3d757bc808d66df74c",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000493.png": "5003e6054dffb019523c92871b021d9e76379099e274ff7698d95cef7d4ef266",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000494.png": "ea5dc158e10ce106a4f50ff0508c7c7c2027f9eec802c3d52219f18efda04626",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000495.png": "473a303820c440dd2e444260f7632f402e635d33a95ce3aa999a4d9a55c95256",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000496.png": "2e5a5a719ade2a8d925525d9e8845838364fa77ca719ce08caf0802118488371",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000497.png": "7d863698265c09ac359c89ee768e1504a8633c4757a061ed080f8c69b5c2cd84",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000498.png": "f2843cd59afcc736485d66da39e40d288728d17957fc411852361c40b83ccecc",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000499.png": "79661d32ed403bec8dd731bb6fe866b5b4547497aebdddb6dbc798ec381116ec",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000500.png": "50cbccdb64061de80327feca5385f0ca3349cbf174865120c405536301d53f81",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000501.png": "ba3845607519f1c749979e8023f4abcebaaef709b8f2873e1678e73255c3aeda",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000502.png": "cf1d6d99bbfcfc168d737a39130e3f701c30b6988e68a207339faa22a7e3974b",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000503.png": "662108c20c927aa2b15265770d41378b138fde709ee5803d8b8033d1367c8d9d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000504.png": "85786356ae5acf142beec543cc48027a67a269715f306837b6a429944319e444",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000505.png": "c373e2e65eec19028cd2d56cc7b5534f87dfcc286db317abfed7e0771e458b50",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000506.png": "76e34e10c2e0d5b4ccb46eabb406909918444e09da205901def97492545b32fa",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000507.png": "d60094d883f9c8d0cb2d7ca1e209fba346594886eef1f0fd7bcb5523b6951466",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000508.png": "08584cbec4368a1c59f3df0bb7bfdfb4a188847f8584869efd0a5d16f4d85ea4",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000509.png": "0031700dad7fe55eecc4e86c6009fc897cc20af6d0f3efba56620297c722f79a",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000510.png": "3de541304520639694ebeaa371c02777dcdc2e4c1ce3b3eba7a49d840fc45d8e",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000511.png": "bcaae2acd76d651b73a98e447a857d33c03fad3c5d2ac3f1b667e1bb533bafe6",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000512.png": "b560a2a2fa8685eddaef18d7a6c9a1ce47fd7a83b44d52619e12ca7eb5169445",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000513.png": "1c2c4f01340dc142966162972d04a5a9a2481f274be5af37e6a31909b73eae5d",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000514.png": "f21d25668c66c67e22d626c7b6059f5a2e0f26d0481045c35c427183c3444b4c",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000515.png": "9503914eeaa9182c4414308a7c4e49223c20433da6aca903ccead9e16b6cea05",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000516.png": "9a7a8ec6b7f01087fc0e2d066231169d88cd88949fbd09f2fddcfd904bb74507",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000517.png": "d8be295937930c8a2398adbb511cb4edeadd0c9050d4bbc75ed650d4821e95d5",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000518.png": "32cf4997328425a299aafbfdd03cc6e533921f815a7058f22a8b4480f938fd70",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000519.png": "d66b9918157015f1053f11976f652776a3989bb5b295976060dbb1caa64555c1",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000520.png": "d052fea2e519478e1c5130b2d3eeaaf4bb00129f68a9f66a2db3e6c6465d6bb5",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000521.png": "a8c472a1a35d6b75f865de01e724243fb0c53d31ac4c5461a52a818d4a24b5ec",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000522.png": "7e86d12168b1e1260b2a487efccaab79823ed3fdfd16fac5bf17b7fffb99353b",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000523.png": "6aca8c03d0d58d7423636e9462f52d8b46d8de8b9fb3632aeaae14b35f186779",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000524.png": "366faa58065995f3d82e0d92d7104912d646155bd29f333848d5186c1af215c7",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000525.png": "fd45ae25b370a5615fbf3f466671d8f73e5c7df81dc93af99ff5b3f226471d57",
+          "11Dec/screw_opening_1797003257572153249/images/observation.images.rgb/episode-000001/frame-000526.png": "9757f6ec2a1fadccd54beaff548004c5237ee00587222433f7407bab8bb45eec"
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 4.0,
+            "a": 89,
+            "b": 114,
+            "source_start": 1797004771.4301472,
+            "source_end": 1797004796.4252706,
+            "speed": 6.248780846595764
+          },
+          {
+            "start": 4.0,
+            "end": 9.5,
+            "a": 239,
+            "b": 286,
+            "source_start": 1797004921.510217,
+            "source_end": 1797004968.5339665,
+            "speed": 8.549772652712734
+          },
+          {
+            "start": 9.5,
+            "end": 15.0,
+            "a": 476,
+            "b": 526,
+            "source_start": 1797005158.631465,
+            "source_end": 1797005208.658674,
+            "speed": 9.095856189727783
+          }
+        ]
+      }
+    ]
+  }
+}
