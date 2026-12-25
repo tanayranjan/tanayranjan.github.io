@@ -16,6 +16,8 @@ Learning, perception and close-range depth: what we built, what worked in simula
 
 At the di.monta Hackathon 2026, our team set out to automate part of the disassembly of a TOMRA T9 reverse vending machine—the kind of machine that takes back empty bottles for recycling. Our robot was a Universal Robots UR20 equipped with an OnRobot 2FG7 gripper and a wrist-mounted RealSense D455 camera.
 
+Our team consisted of [Smit Vadera](https://www.linkedin.com/in/smit-vadera-25a928248/), [Abhinav Vattumilli](https://www.linkedin.com/in/abhinav-vattumilli/), [Vaishnava Hari](https://www.linkedin.com/in/vaishnavahari/) and myself.
+
 The goal sounded manageable: open the machine, undo a fastener, and remove the PCB module. In practice, each of those steps contained a different robotics problem. The door was self-closing, the PCB module was awkward to grasp, and the machine could change position between test runs. A sequence of fixed robot waypoints would only solve one arrangement of the cell.
 
 We explored two main software approaches: robot learning in simulation, followed by perception and model-based manipulation. Neither became a complete autonomous hardware solution before the deadline. We did, however, build useful pieces, obtain simulation results, and learn where our assumptions broke down.
